@@ -1,0 +1,218 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+  background: #f5f5f5;
+  padding: 30px;
+}
+
+/* Main Container */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Success Message */
+.success {
+  background: #eeeeee;
+  color: #222;
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Form */
+.student-form {
+  margin-bottom: 30px;
+}
+
+/* Row */
+.row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.student-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  background: transparent;
+  outline: none;
+  font-size: 15px;
+}
+
+/* Textarea */
+.student-form textarea {
+  width: 100%;
+  height: 90px;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  background: transparent;
+  outline: none;
+  resize: none;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* Focus */
+.student-form input:focus,
+.student-form textarea:focus {
+  border-color: #000;
+}
+
+/* Submit Button */
+.student-form button {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.student-form button:hover {
+  background: #333;
+}
+
+/* Table Section */
+.table-section {
+  margin-top: 20px;
+}
+
+/* Table Header */
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Student Records */
+.table-header h2 {
+  color: #222;
+}
+
+/* Clear Button */
+.clear-btn {
+  background: #444;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #222;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Table Head */
+table th {
+  background: #000;
+  color: white;
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+/* Table Data */
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Alternate Row Color */
+table tbody tr:nth-child(even) {
+  background: #f8f8f8;
+}
+
+/* Hover */
+table tbody tr:hover {
+  background: #efefef;
+}
+
+/* Edit Button */
+.edit-btn {
+  background: #444;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  margin-right: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #222;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #777;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #555;
+}
+
+/* No Records */
+td[colspan] {
+  padding: 20px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .row {
+    flex-direction: column;
+  }
+
+  .table-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
